@@ -1,0 +1,50 @@
+# Node/React
+frontend/node_modules/
+frontend/build/
+frontend/coverage/
+frontend/npm-debug.log*
+frontend/yarn-debug.log*
+frontend/yarn-error.log*
+pnpm-debug.log*
+
+# Java/Maven
+**/target/
+*.class
+*.jar
+*.war
+*.ear
+dependency-reduced-pom.xml
+
+# IDE/project files
+.vscode/
+.idea/
+*.iml
+.project
+.classpath
+.settings/
+backend/.metadata/
+backend/.project
+backend/.classpath
+backend/.settings/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+logs/
+*.log
+
+# Env/secrets
+.env
+.env.*
+frontend/.env
+frontend/.env.*
+backend/src/main/resources/application-local.properties
+
+# Misc/build
+dist/
+build/
+*.swp
+*.swo
+.eslintcache
